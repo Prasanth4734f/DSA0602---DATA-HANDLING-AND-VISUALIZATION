@@ -1,0 +1,7 @@
+Flight_ID,Airline,Origin,Destination,Sched_Dep_Hour,Dep_Delay_min,Arr_Delay_min,Delay_Cause
+F01,Airline_A,BLR,DEL,6,5,2,None
+F02,Airline_B,DEL,BOM,18,42,35,Weather
+F03,Airline_A,MAA,CCU,9,15,10,ATC
+F04,Airline_C,BOM,BLR,21,65,58,Technical
+F05,Airline_B,HYD,DEL,14,0,-6,None
+F06,Airline_C,CCU,MAA,19,28,22,Late Aircraft
