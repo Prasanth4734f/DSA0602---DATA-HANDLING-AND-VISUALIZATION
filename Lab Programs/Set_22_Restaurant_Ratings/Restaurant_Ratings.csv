@@ -1,0 +1,7 @@
+Restaurant_ID,Locality,Cuisine,Avg_Cost_for_Two,Votes,Rating,Online_Order,Table_Booking
+RS1,Indiranagar,North Indian,900,1450,4.3,Yes,No
+RS2,Koramangala,Cafe,600,3200,4.6,Yes,No
+RS3,Jayanagar,South Indian,300,5400,4.4,No,No
+RS4,Whitefield,Continental,1800,820,4.0,Yes,Yes
+RS5,HSR Layout,Chinese,700,210,3.6,Yes,No
+RS6,MG Road,Fine Dining,3500,980,4.5,No,Yes

@@ -1,0 +1,7 @@
+Call_ID,Agent,Channel,Wait_Time_sec,Handle_Time_min,Resolved,CSAT,Hour
+C01,A1,Phone,45,6.5,Yes,5,9
+C02,A2,Chat,120,9.0,No,2,11
+C03,A1,Email,300,12.0,Yes,4,14
+C04,A3,Phone,20,4.0,Yes,5,16
+C05,A2,Phone,180,11.5,No,1,18
+C06,A3,Chat,60,7.5,Yes,4,20
