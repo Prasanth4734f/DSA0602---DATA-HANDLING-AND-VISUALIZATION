@@ -1,7 +1,0 @@
-Book_ID,Subject,Format,Copies,Issues_Per_Month,Avg_Loan_Days,Overdue_Count,Month
-B01,AI,Print,8,46,12,5,Jan
-B02,Data Science,eBook,20,88,9,0,Jan
-B03,Literature,Print,5,12,18,3,Feb
-B04,AI,eBook,25,104,7,0,Feb
-B05,Mathematics,Print,10,30,15,6,Mar
-B06,Data Science,Print,6,40,14,4,Mar

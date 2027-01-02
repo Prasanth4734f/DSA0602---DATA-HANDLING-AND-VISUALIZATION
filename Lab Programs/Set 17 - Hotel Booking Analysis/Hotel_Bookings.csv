@@ -1,7 +1,0 @@
-Booking_ID,Hotel_Type,Lead_Time_days,Nights,Adults,ADR_Rs,Booking_Channel,Cancelled
-H01,Resort,120,4,2,6500,OTA,No
-H02,City,7,1,1,3200,Direct,No
-H03,Resort,210,5,2,7200,OTA,Yes
-H04,City,45,2,2,4100,Corporate,No
-H05,Resort,30,3,3,5800,Direct,No
-H06,City,90,2,1,3600,OTA,Yes

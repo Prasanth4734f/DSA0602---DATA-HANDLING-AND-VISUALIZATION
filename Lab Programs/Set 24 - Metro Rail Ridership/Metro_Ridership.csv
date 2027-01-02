@@ -1,7 +1,0 @@
-Station,Line,Hour,Entries,Exits,Avg_Wait_min,Day_Type
-Central,Blue,8,5200,3100,3.5,Weekday
-Airport,Green,8,1800,2600,6.0,Weekday
-Central,Blue,18,3400,5600,3.0,Weekday
-Tech Park,Green,18,4800,1500,4.5,Weekday
-Central,Blue,12,2100,2300,5.0,Weekend
-Tech Park,Green,12,600,900,8.0,Weekend

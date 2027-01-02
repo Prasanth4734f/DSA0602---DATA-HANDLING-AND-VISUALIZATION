@@ -1,7 +1,0 @@
-Site_ID,River,Latitude,Longitude,pH,DO_mg_L,BOD_mg_L,Coliform_MPN,Season
-W1,Ganga,25.32,82.99,7.8,6.2,3.5,2400,Pre-monsoon
-W2,Yamuna,28.61,77.23,7.4,2.1,18.0,120000,Pre-monsoon
-W3,Cauvery,12.30,76.65,7.6,7.0,2.1,800,Monsoon
-W4,Godavari,17.00,81.78,7.9,6.5,2.8,1500,Monsoon
-W5,Krishna,16.51,80.64,8.1,5.8,4.0,3200,Post-monsoon
-W6,Narmada,22.72,75.86,7.7,6.9,2.4,900,Post-monsoon

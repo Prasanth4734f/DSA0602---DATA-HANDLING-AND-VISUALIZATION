@@ -1,7 +1,0 @@
-Batch_ID,Machine,Shift,Units_Produced,Defects,Temperature_C,Vibration_mm_s,Operator_Exp_yrs
-BT1,M1,Morning,1200,18,68,2.1,8
-BT2,M2,Morning,1150,35,74,4.5,3
-BT3,M1,Night,1100,25,70,2.8,5
-BT4,M3,Evening,1250,12,66,1.6,10
-BT5,M2,Night,1050,48,77,5.2,2
-BT6,M3,Morning,1300,15,67,1.9,7
