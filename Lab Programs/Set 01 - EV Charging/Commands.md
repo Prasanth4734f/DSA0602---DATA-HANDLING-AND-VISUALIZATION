@@ -2,7 +2,7 @@
 
 ## 1. Run the Python Program
 ```cmd
-cd "c:\Subjects\DSA0602 - Data Handling and Data Visualization\Lab Programs\Set 1 - EV Charging"
+cd "c:\Subjects\DSA0602 - Data Handling and Data Visualization\Lab Programs\Set 01 - EV Charging"
 python set1_programs.py
 ```
 

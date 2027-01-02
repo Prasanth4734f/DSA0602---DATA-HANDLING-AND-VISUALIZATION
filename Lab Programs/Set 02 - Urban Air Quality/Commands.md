@@ -2,7 +2,7 @@
 
 ## 1. Run the Python Program
 ```cmd
-cd "c:\Subjects\DSA0602 - Data Handling and Data Visualization\Lab Programs\Set 2 - Urban Air Quality"
+cd "c:\Subjects\DSA0602 - Data Handling and Data Visualization\Lab Programs\Set 02 - Urban Air Quality"
 python set2_programs.py
 ```
 

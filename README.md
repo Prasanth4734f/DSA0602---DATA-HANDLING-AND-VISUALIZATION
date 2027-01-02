@@ -11,15 +11,15 @@ DSA0602---DATA-HANDLING-AND-VISUALIZATION/
     ├── docs/
     │   ├── 31 Dec Session 7 - IP - Assgn 1.pdf
     │   └── DSA06 New_ List of Experiments Python Tableau PowerBI.pdf
-    ├── Set 1 - EV Charging/
-    ├── Set 2 - Urban Air Quality/
-    ├── Set 3 - Crop Yield Rainfall/
-    ├── Set 4 - Food Delivery Performance/
-    ├── Set 5 - Ride Hailing Trips/
-    ├── Set 6 - UPI Growth Analysis/
-    ├── Set 7 - Wearable Fitness Tracker/
-    ├── Set 8 - Solar Power Plant/
-    ├── Set 9 - Smart Home IoT/
+    ├── Set 01 - EV Charging/
+    ├── Set 02 - Urban Air Quality/
+    ├── Set 03 - Crop Yield Rainfall/
+    ├── Set 04 - Food Delivery Performance/
+    ├── Set 05 - Ride Hailing Trips/
+    ├── Set 06 - UPI Growth Analysis/
+    ├── Set 07 - Wearable Fitness Tracker/
+    ├── Set 08 - Solar Power Plant/
+    ├── Set 09 - Smart Home IoT/
     ├── Set 10 - T20 Cricket Batting/
     ├── Set 11 - Movie Box Office/
     ├── Set 12 - Music Streaming Features/
@@ -42,7 +42,7 @@ Each `Set_XX_*` folder is self-contained and includes:
 ## Quick Start (Windows `cmd`)
 
 ```cmd
-cd "Lab Programs\Set 1 - EV Charging"
+cd "Lab Programs\Set 01 - EV Charging"
 python set1_programs.py
 start q1_polar_vs_cartesian.png
 ```
@@ -57,15 +57,15 @@ pip install pandas matplotlib seaborn numpy statsmodels scipy pywaffle plotly sc
 
 | Set | Topic | Folder |
 | :--- | :--- | :--- |
-| Set 1 | EV Charging Station Utilization | `Lab Programs/Set 1 - EV Charging/` |
-| Set 2 | Urban Air Quality Monitoring | `Lab Programs/Set 2 - Urban Air Quality/` |
-| Set 3 | Crop Yield and Rainfall Analysis | `Lab Programs/Set 3 - Crop Yield Rainfall/` |
-| Set 4 | Food Delivery Performance | `Lab Programs/Set 4 - Food Delivery Performance/` |
-| Set 5 | Ride-Hailing Trip Analysis | `Lab Programs/Set 5 - Ride Hailing Trips/` |
-| Set 6 | Digital Payment (UPI) Growth Analysis | `Lab Programs/Set 6 - UPI Growth Analysis/` |
-| Set 7 | Wearable Fitness Tracker Analysis | `Lab Programs/Set 7 - Wearable Fitness Tracker/` |
-| Set 8 | Solar Power Plant Generation | `Lab Programs/Set 8 - Solar Power Plant/` |
-| Set 9 | Smart Home IoT Sensor Monitoring | `Lab Programs/Set 9 - Smart Home IoT/` |
+| Set 1 | EV Charging Station Utilization | `Lab Programs/Set 01 - EV Charging/` |
+| Set 2 | Urban Air Quality Monitoring | `Lab Programs/Set 02 - Urban Air Quality/` |
+| Set 3 | Crop Yield and Rainfall Analysis | `Lab Programs/Set 03 - Crop Yield Rainfall/` |
+| Set 4 | Food Delivery Performance | `Lab Programs/Set 04 - Food Delivery Performance/` |
+| Set 5 | Ride-Hailing Trip Analysis | `Lab Programs/Set 05 - Ride Hailing Trips/` |
+| Set 6 | Digital Payment (UPI) Growth Analysis | `Lab Programs/Set 06 - UPI Growth Analysis/` |
+| Set 7 | Wearable Fitness Tracker Analysis | `Lab Programs/Set 07 - Wearable Fitness Tracker/` |
+| Set 8 | Solar Power Plant Generation | `Lab Programs/Set 08 - Solar Power Plant/` |
+| Set 9 | Smart Home IoT Sensor Monitoring | `Lab Programs/Set 09 - Smart Home IoT/` |
 | Set 10 | T20 Cricket Batting Performance | `Lab Programs/Set 10 - T20 Cricket Batting/` |
 | Set 11 | Movie Box Office and OTT Performance | `Lab Programs/Set 11 - Movie Box Office/` |
 | Set 12 | Music Streaming Audio Features | `Lab Programs/Set 12 - Music Streaming Features/` |

@@ -2,7 +2,7 @@
 
 ## 1. Run the Python Program
 ```cmd
-cd "c:\Subjects\DSA0602 - Data Handling and Data Visualization\Lab Programs\Set 4 - Food Delivery Performance"
+cd "c:\Subjects\DSA0602 - Data Handling and Data Visualization\Lab Programs\Set 04 - Food Delivery Performance"
 python set4_programs.py
 ```
 

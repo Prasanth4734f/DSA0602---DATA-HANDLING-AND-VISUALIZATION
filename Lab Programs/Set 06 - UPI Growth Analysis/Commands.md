@@ -2,7 +2,7 @@
 
 ## 1. Run the Python Program
 ```cmd
-cd "c:\Subjects\DSA0602 - Data Handling and Data Visualization\Lab Programs\Set 6 - UPI Growth Analysis"
+cd "c:\Subjects\DSA0602 - Data Handling and Data Visualization\Lab Programs\Set 06 - UPI Growth Analysis"
 python set6_programs.py
 ```
 

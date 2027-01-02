@@ -2,7 +2,7 @@
 
 ## 1. Run the Python Program
 ```cmd
-cd "c:\Subjects\DSA0602 - Data Handling and Data Visualization\Lab Programs\Set 5 - Ride Hailing Trips"
+cd "c:\Subjects\DSA0602 - Data Handling and Data Visualization\Lab Programs\Set 05 - Ride Hailing Trips"
 python set5_programs.py
 ```
 

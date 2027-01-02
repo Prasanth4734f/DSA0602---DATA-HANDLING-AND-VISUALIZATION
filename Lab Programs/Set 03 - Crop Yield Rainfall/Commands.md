@@ -2,7 +2,7 @@
 
 ## 1. Run the Python Program
 ```cmd
-cd "c:\Subjects\DSA0602 - Data Handling and Data Visualization\Lab Programs\Set 3 - Crop Yield Rainfall"
+cd "c:\Subjects\DSA0602 - Data Handling and Data Visualization\Lab Programs\Set 03 - Crop Yield Rainfall"
 python set3_programs.py
 ```
 

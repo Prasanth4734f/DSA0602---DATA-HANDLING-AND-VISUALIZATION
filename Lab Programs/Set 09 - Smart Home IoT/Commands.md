@@ -2,7 +2,7 @@
 
 ## 1. Run the Python Program
 ```cmd
-cd "c:\Subjects\DSA0602 - Data Handling and Data Visualization\Lab Programs\Set 9 - Smart Home IoT"
+cd "c:\Subjects\DSA0602 - Data Handling and Data Visualization\Lab Programs\Set 09 - Smart Home IoT"
 python set9_programs.py
 ```
 

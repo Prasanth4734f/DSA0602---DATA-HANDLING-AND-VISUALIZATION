@@ -2,7 +2,7 @@
 
 ## 1. Run the Python Program
 ```cmd
-cd "c:\Subjects\DSA0602 - Data Handling and Data Visualization\Lab Programs\Set 7 - Wearable Fitness Tracker"
+cd "c:\Subjects\DSA0602 - Data Handling and Data Visualization\Lab Programs\Set 07 - Wearable Fitness Tracker"
 python set7_programs.py
 ```
 

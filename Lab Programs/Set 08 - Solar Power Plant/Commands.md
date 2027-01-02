@@ -2,7 +2,7 @@
 
 ## 1. Run the Python Program
 ```cmd
-cd "c:\Subjects\DSA0602 - Data Handling and Data Visualization\Lab Programs\Set 8 - Solar Power Plant"
+cd "c:\Subjects\DSA0602 - Data Handling and Data Visualization\Lab Programs\Set 08 - Solar Power Plant"
 python set8_programs.py
 ```
 
